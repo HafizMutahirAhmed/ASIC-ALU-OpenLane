@@ -1,0 +1,6 @@
+Partial/Required:  1.84, Required:    400.0, Partial:   736.47, Net: net14, Pin: _881_/D, Layer: met1
+Partial/Required:  1.51, Required:    400.0, Partial:   603.69, Net: net23, Pin: _862_/D, Layer: met1
+Partial/Required:  1.27, Required:    400.0, Partial:   506.69, Net: net30, Pin: _867_/D, Layer: met1
+Partial/Required:  1.22, Required:    400.0, Partial:   488.78, Net: net31, Pin: _868_/D, Layer: met1
+Partial/Required:  1.07, Required:    400.0, Partial:   429.58, Net: result_next\[2\], Pin: _830_/D, Layer: met1
+Partial/Required:  1.02, Required:    400.0, Partial:   407.56, Net: result_next\[22\], Pin: _850_/D, Layer: met1

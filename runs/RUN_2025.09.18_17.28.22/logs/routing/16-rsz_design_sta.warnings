@@ -1,0 +1,24 @@
+[WARNING GRT-0026] Missing route to pin _400_/X.
+[WARNING GRT-0026] Missing route to pin _416_/X.
+[WARNING GRT-0026] Missing route to pin _552_/A.
+[WARNING GRT-0026] Missing route to pin _580_/Y.
+[WARNING GRT-0026] Missing route to pin _582_/B.
+[WARNING GRT-0026] Missing route to pin _767_/A2.
+[WARNING GRT-0026] Missing route to pin _618_/A.
+[WARNING GRT-0026] Missing route to pin split1/A.
+[WARNING GRT-0026] Missing route to pin _618_/X.
+[WARNING GRT-0026] Missing route to pin input30/A.
+[WARNING GRT-0026] Missing route to pin output71/X.
+[WARNING GRT-0026] Missing route to pin output73/X.
+[WARNING GRT-0026] Missing route to pin output77/X.
+[WARNING GRT-0026] Missing route to pin output79/X.
+[WARNING GRT-0026] Missing route to pin output83/X.
+[WARNING GRT-0026] Missing route to pin output89/X.
+[WARNING GRT-0026] Missing route to pin output92/X.
+[WARNING GRT-0026] Missing route to pin input18/X.
+[WARNING GRT-0026] Missing route to pin input30/X.
+[WARNING GRT-0026] Missing route to pin output77/A.
+[WARNING GRT-0026] Missing route to pin output79/A.
+[WARNING GRT-0026] Missing route to pin output83/A.
+[WARNING GRT-0026] Missing route to pin split1/X.
+[WARNING] Did not save OpenROAD database!

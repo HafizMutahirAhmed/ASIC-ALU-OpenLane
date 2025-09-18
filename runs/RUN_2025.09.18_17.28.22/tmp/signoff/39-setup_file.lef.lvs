@@ -1,0 +1,1 @@
+lvs {/openlane/designs/ALU/runs/RUN_2025.09.18_17.28.22/results/signoff/ALU.spice ALU} {/openlane/designs/ALU/runs/RUN_2025.09.18_17.28.22/tmp/signoff/36-ALU.pnl.v ALU} /home/mutahir/.ciel/sky130A/libs.tech/netgen/sky130A_setup.tcl /openlane/designs/ALU/runs/RUN_2025.09.18_17.28.22/logs/signoff/39-ALU.lef.lvs.log -json
